@@ -1,0 +1,52 @@
+:root{
+    --main-white-color: #FFFFFF;
+    --main-theme-color: #236f76;
+    --main-secondary-color: #236f76;
+    --main-button-bg-color: #016D77;
+    --main-button-hover-bg-color: #052B31;
+    --main-button-text-color: #FFFFFF;
+    --main-button-hover-text-color: #C0DECD;
+    ---dark-green: #052B31;
+    ---2nd-dark-green: #002A2E;
+    ---black: #000000;
+    ---white: #ffffff;
+    ---logo-green: #236f76;
+}
+
+body { background-color: #f0f0f1 !important; }
+.notice{ display: none;}
+#wpcontent{ padding-left: 0px;}
+#wpbody{ background: #f1fff7;}
+
+/* HEADET TITLE PART  */
+.dashboard-wrap{ display: flex; flex-direction: column; margin: 0; }
+.dashboard-wrap .header {  background: var(--main-theme-color); height: 150px; display: flex; align-items: center; }
+.dashboard-wrap .header::before {  background: var(--main-theme-color); content: " "; height: 235px; left: 0; position: absolute; top: 0; width: 100%; }
+.dashboard-wrap .header .header-content { width: 95%; margin-left: auto; margin-right: auto; z-index: 0; }
+.dashboard-wrap .header .header-content h1 { color: white; padding: 0px; font-size: 32px; }
+
+/* BOTTOM HEADER BODY PART  */
+.dashboard-wrap .content { background: #f1fff7; padding: 30px 0; }
+.dashboard-wrap .content .patient-info{ position: relative; width: 95%; margin-left: auto; margin-right: auto; gap: 30px; flex-wrap: nowrap; }
+
+.dashboard-wrap .content .patient-info .pt-dtl-col, .dashboard-wrap .content .patient-info .ord-dtl-col{ border: none; border-color: #236f76b3; border-radius: 15px; box-shadow: 0px 0px 10px rgb(50 113 117 / 15%);}
+.dashboard-wrap .content .patient-info .pt-dtl-col img.pt-avatar{ height: 125px; width: 125px; border-radius: 50%; align-self: center; vertical-align: middle; aspect-ratio: auto 125 / 125; margin-top: 5px;}
+.dashboard-wrap .content .patient-info .pt-dtl-col .pt-avatar-name { font-size: 26px; line-height: 35px; text-align: center; }
+.dashboard-wrap .content .patient-info .pt-dtl-col .pt-more-dtl table { border-collapse: unset; border-radius: 10px; border-color: #3271753b;background: #f8fffb; border-spacing: 5px; }
+.dashboard-wrap .content .patient-info .pt-dtl-col .pt-more-dtl table tbody { background: #f8fffb; }
+.dashboard-wrap .content .patient-info .pt-dtl-col .pt-more-dtl table tbody tr th { font-weight: 600; }
+.ord-smry{ font-size: 22px; line-height: 30px; }
+.dashboard-wrap .content .patient-info .ord-dtl-col .ord-btns-cols{ gap: 15px;}
+.dashboard-wrap .content .patient-info .ord-dtl-col .ord-btns-cols a { padding: 4px 12px; transition: 0.3s ease-in-out;}
+.dashboard-wrap .content .patient-info .ord-dtl-col .ord-btns-cols a.button { background: var(---white); border-color: var(---logo-green); color: var(---logo-green);}
+.dashboard-wrap .content .patient-info .ord-dtl-col .ord-btns-cols a.button:hover { background: var(---logo-green); border-color: var(---logo-green); color: var(---white);}
+.dashboard-wrap .content .patient-info .ord-dtl-col .ord-btns-cols a.button-primary { background: var(---logo-green); border-color: var(---logo-green); color: var(---white); }
+.dashboard-wrap .content .patient-info .ord-dtl-col .ord-btns-cols a.button-primary:hover { background: var(---white); border-color: var(---logo-green); color: var(---logo-green);}
+.block-cat .button-primary { padding: 4px 12px; transition: 0.3s ease-in-out;}
+.block-cat .button-primary { background: var(---logo-green); border-color: var(---logo-green); color: var(---white); }
+.block-cat .button-primary:hover { background: var(---white); border-color: var(---logo-green); color: var(---logo-green);}
+/* Custom cards  */
+.card.light-gn { color: var(---logo-green); border-color: var(---logo-green);}
+.card.custom-card { border: 0px; border-bottom-width: 4px; box-shadow: 0px 0px 4px rgb(0 0 0 / 12%); border-radius: 10px; border-style: solid;}
+.card.custom-card .smry-lbl { font-size: 20px; line-height: 25px; font-weight: 600; }
+.card.custom-card .smry-count { font-size: 16px; line-height: 25px; font-weight: 500; }
